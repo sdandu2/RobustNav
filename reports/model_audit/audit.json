@@ -1,0 +1,32 @@
+{
+  "status": "pass",
+  "frozen_files": 34,
+  "crossed_episodes": 2160,
+  "validation_observations": 10290,
+  "model_instances": 6,
+  "learning_replays": 2,
+  "figures": 8,
+  "sha256": {
+    "crossed_episodes.csv": "f1cc3558aff025a7c11c44aed7485dada5c0ff13e82250494206bcc623bad156",
+    "crossed_intervals.csv": "f058f8a3c537ac56435a594bf1d074ebbdabf3a88ac8d824cc4edde90bcb579d",
+    "figures\\01_prediction_rmse.png": "dc295da2a6fe9ef876e8ebf8ea1576267d03ae8bf777b8a39b8818f84470d21c",
+    "figures\\02_actual_vs_predicted.png": "592dc81c0f6485ad53aeea32ffae2863987328b1907a86bb8bf9ff487cbb568c",
+    "figures\\03_residual_distribution.png": "5094a3666d134943464e12fde0ed8a991df848db3fbf0b3b0c2f21176047ef55",
+    "figures\\04_maneuver_errors.png": "a402b29c945b1675a37dbad20630ef5dae880ed2e809b9cfce8aa9f414dcd83e",
+    "figures\\05_feature_permutation.png": "649df9be77307eebd691799ab79599364ec718c321cc332ef08d11c60ceed095",
+    "figures\\06_learning_curves.png": "dd4296df48cba5e938c3ff279bbbb828ca71e1f773f0bd07c1e84b21ebe02f2b",
+    "figures\\07_crossed_seed_success.png": "94dff1e68123d23fa8cf0c9e2d92a053ee507ef0cc59e1cdec64d93e04e742c7",
+    "figures\\08_inference_latency.png": "be64b97c64a5cc3809ece42977e95d9f89736169cbf1e5be94cb38e6d3c1de88",
+    "frozen_sha256.json": "b9cafc3be01994689793b0e420db80820506bdc94fc275d0f3a3c135fd15750b",
+    "inference_latency.csv": "ec6b8840156aacf61de28754b82d3f7162c251b4bf24dd998f5958253b5498c0",
+    "learning_curves.csv": "8da5046eca3c5b910dfb2a64d192ed710edf6d62edf593dfc2632d48cd37182e",
+    "learning_replay_check.csv": "d400b13ff0d564a960d357ae26b73958781db4db0b29f54fdeac2a5a3260681c",
+    "maneuver_metrics.csv": "3f06f90851da39c73eb72a35f767176468de563d3908c97028b26f65e3e73944",
+    "model_inventory.csv": "6f3a10a2e52c80155a0d8dbc791d9b1f5a57ac98e2d1accf80b38b039da944c3",
+    "permutation.csv": "0d77548c349367b09bbd8df27fba95a1f4f0051c6af2317b211fae0e46ec28bb",
+    "prediction_metrics.csv": "aca7a7f907491e76be85ec45096f87ff71d1ace5f526dd6938913a050e2592a1",
+    "regression_tests.txt": "38aa9e85371b3617eeae9f072f489b4b2468c075c3b8edab8bb0236b3f3aa908",
+    "RESEARCH_SUMMARY.md": "9e0ab11761d5033dd58d17461d144d9d24190d95a6cabe8626ab4ed289c45209",
+    "residuals_seed31.csv": "496cb07cf2c68f106fbae3af811569cf6d4a2a1cc66004e3f1f099a343a92888"
+  }
+}

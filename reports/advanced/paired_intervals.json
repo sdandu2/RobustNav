@@ -1,0 +1,102 @@
+[
+  {
+    "condition": "clean",
+    "metric": "success_delta",
+    "estimate": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "paired_episodes": 180
+  },
+  {
+    "condition": "clean",
+    "metric": "time_delta",
+    "estimate": 0.8744444444444445,
+    "ci95": [
+      0.8105416666666667,
+      0.9416666666666667
+    ],
+    "paired_episodes": 180
+  },
+  {
+    "condition": "mild",
+    "metric": "success_delta",
+    "estimate": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "paired_episodes": 180
+  },
+  {
+    "condition": "mild",
+    "metric": "time_delta",
+    "estimate": 2.433888888888888,
+    "ci95": [
+      2.3455555555555554,
+      2.526111111111111
+    ],
+    "paired_episodes": 180
+  },
+  {
+    "condition": "strong",
+    "metric": "success_delta",
+    "estimate": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "paired_episodes": 180
+  },
+  {
+    "condition": "strong",
+    "metric": "time_delta",
+    "estimate": 6.140555555555553,
+    "ci95": [
+      5.943874999999999,
+      6.341125000000001
+    ],
+    "paired_episodes": 180
+  },
+  {
+    "condition": "severe",
+    "metric": "success_delta",
+    "estimate": 0.03888888888888889,
+    "ci95": [
+      0.016666666666666666,
+      0.06111111111111111
+    ],
+    "paired_episodes": 180
+  },
+  {
+    "condition": "severe",
+    "metric": "time_delta",
+    "estimate": 12.640462427745662,
+    "ci95": [
+      12.26452969876241,
+      13.040031976744185
+    ],
+    "paired_episodes": 173
+  },
+  {
+    "condition": "extreme",
+    "metric": "success_delta",
+    "estimate": 0.17222222222222222,
+    "ci95": [
+      0.16666666666666666,
+      0.18333333333333332
+    ],
+    "paired_episodes": 180
+  },
+  {
+    "condition": "extreme",
+    "metric": "time_delta",
+    "estimate": 18.505369127516783,
+    "ci95": [
+      17.970263513513515,
+      19.027034684684686
+    ],
+    "paired_episodes": 149
+  }
+]

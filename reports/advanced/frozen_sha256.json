@@ -1,0 +1,13 @@
+{
+  "data/manifest.json": "2fe41df14b8f96aa3a8e6d73375b2f04c58de198101770f039c98193995e067e",
+  "data/train.npz": "7c0692e2d60ac538a5b6897b8e081cb0898ca1c46adac57f57210dfdfc126d44",
+  "data/validation.npz": "bd31ef835936b7e7efcfde970035822dfb10647db9ffbaa6c6c4cb74db78a3d1",
+  "models/clean_mlp_31.joblib": "40799334fdc35ebfccfa75170d07bb44e932eeab535db7542950a3670072fb4c",
+  "models/clean_mlp_32.joblib": "3d9128e78aa436383857f15ec56835414a178ca2cafdba7e5d53108391b6219a",
+  "models/clean_mlp_33.joblib": "3cc304ee3332a43620b32cacd5e9036382cc2fee47ef3c83977527346f867030",
+  "models/robust_mlp_31.joblib": "1fcf72a1039ac933d24b41afb46b80254689eed33dd0759cb235e768452aa7ff",
+  "models/robust_mlp_32.joblib": "2417d9cf4f375aea2224a4d8c0d2c46d90c7ad6a5ee6e08661e64b18a2cb7c04",
+  "models/robust_mlp_33.joblib": "90e74a6fa73d716d5714323c9c79c6fb66741818e93fea74f328fadbcb550dac",
+  "reports/test.csv": "a990e6efb79399cbfe67d865d1dcff4563cb8499f7c20c9e95f4f661fdfc8b59",
+  "reports/validation.csv": "6283575692a881cfc5b1c2dea6c607c2176b10b66d8d5d9789cdfb4e01e92308"
+}

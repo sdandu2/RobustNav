@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "mode": "Chromium offline with real FastAPI TestClient responses",
+  "checks": [
+    "four controllers",
+    "playback",
+    "spatial",
+    "inspection",
+    "overlay",
+    "custom dropout",
+    "map editor",
+    "batch",
+    "research",
+    "models",
+    "methodology",
+    "overview",
+    "mobile layout",
+    "no JS errors"
+  ]
+}

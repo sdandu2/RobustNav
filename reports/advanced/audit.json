@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "original_frozen_files": 11,
+  "advanced_unique_maps": 100,
+  "development": {
+    "maps": 40,
+    "episodes": 320,
+    "successes": 313
+  },
+  "test": {
+    "maps": 60,
+    "episodes": 3600,
+    "successes": 3520
+  },
+  "sha256": {
+    "constant_ray_ablation.csv": "898059b4bc32277f29cb41e74270353fa608e3156a0d67da552d02d8a15fe2c2",
+    "development_v1.csv": "a1e3de565e6e7ab05313b92423f65507dad21a6f044fc03c1fd4ce89121e05c4",
+    "family_summary.csv": "bdf6e51c99d32d7953fed870cc7df73a1b7d2b2ab66f98594e1b067538c8b5a2",
+    "map_complexity.csv": "b48192c5bfe43677e46a01dee617b25bfd9a7231d328e3c937c9f8e7293b5ebd",
+    "original_map_complexity.csv": "79041036d7a9f119fc5eec3401f8a32d9d6ba518f408dadd1657e6eddd944436",
+    "summary.csv": "830f2df2355f74777edd72a97d9f8ff88ec1b453ac0c97184b23d17168d9d62c",
+    "test_v1.csv": "8b398b3f150677b9b10c887dbd08fd3ad7bfb4b5b25e7f2fa53e466eed0cd19c",
+    "timeout_diagnostic.csv": "9ec428e7392c9c99f0520538c47caa1d55bf981776d21ae738075496a857204f",
+    "development_v1_manifest.json": "c792ab4f80f6eba98b72c61e3feeab5857aad47e354e6b528f81f8a2cba6536e",
+    "test_v1_manifest.json": "3d00c04bd990ba40c2d880a6bca7ef00ffad498bb3ddb0df8cbd60638775918d"
+  }
+}

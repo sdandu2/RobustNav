@@ -1,0 +1,7 @@
+controller,model_seed,parameters,file_bytes
+clean_mlp,31,5314,94474
+clean_mlp,32,5314,94474
+clean_mlp,33,5314,94474
+robust_mlp,31,5314,94474
+robust_mlp,32,5314,94474
+robust_mlp,33,5314,94474

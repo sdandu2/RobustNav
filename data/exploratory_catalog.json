@@ -1,0 +1,962 @@
+[
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90000,
+    "map_id": "034c946ca973446dface",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.16449247638902917,
+      "route_length": 12.302028749134502,
+      "tortuosity": 1.0859838096345658,
+      "turn_count": 4,
+      "turn_radians": 2.9372652995880943,
+      "min_route_clearance": 0.1544283084593694,
+      "constrained_route_fraction": 0.5868167202572347
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90001,
+    "map_id": "23e751fe6d54c56c7263",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.15464408302169497,
+      "route_length": 12.393522385285848,
+      "tortuosity": 1.077693562600205,
+      "turn_count": 4,
+      "turn_radians": 2.9364228139445734,
+      "min_route_clearance": 0.16574589785644045,
+      "constrained_route_fraction": 0.4768740031897927
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90002,
+    "map_id": "00a807087daf43ea1780",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.16333729490989599,
+      "route_length": 13.141428685596434,
+      "tortuosity": 1.115948432404802,
+      "turn_count": 4,
+      "turn_radians": 3.4955805384377205,
+      "min_route_clearance": 0.14654506073330892,
+      "constrained_route_fraction": 0.6159638554216867
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90003,
+    "map_id": "d9e4aebd432fd4698047",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.13287410338170644,
+      "route_length": 12.27504236925401,
+      "tortuosity": 1.0742400498502804,
+      "turn_count": 4,
+      "turn_radians": 2.9125200516325096,
+      "min_route_clearance": 0.13522409483115616,
+      "constrained_route_fraction": 0.5845410628019324
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90004,
+    "map_id": "0cc79f1d5b4d54d6ce7f",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.1469631587965415,
+      "route_length": 12.573069367995258,
+      "tortuosity": 1.0852212423142171,
+      "turn_count": 3,
+      "turn_radians": 3.0478371025861977,
+      "min_route_clearance": 0.13757421405680342,
+      "constrained_route_fraction": 0.5511811023622047
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90005,
+    "map_id": "91fb57beceee271dcb8a",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.1437896278448069,
+      "route_length": 11.919800981340448,
+      "tortuosity": 1.0669596045322203,
+      "turn_count": 3,
+      "turn_radians": 2.6988989776713637,
+      "min_route_clearance": 0.13744515810951358,
+      "constrained_route_fraction": 0.6135986733001658
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90006,
+    "map_id": "bd7d7c68ad868671e789",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.14858686578084077,
+      "route_length": 12.132774552135498,
+      "tortuosity": 1.0731655241595965,
+      "turn_count": 3,
+      "turn_radians": 2.688408177605047,
+      "min_route_clearance": 0.13038004445338425,
+      "constrained_route_fraction": 0.6166394779771615
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90007,
+    "map_id": "d4b263b3bb9aaba0f0ca",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.15299240050186852,
+      "route_length": 12.162074824323915,
+      "tortuosity": 1.0713787198624387,
+      "turn_count": 3,
+      "turn_radians": 2.869878521796992,
+      "min_route_clearance": 0.15312473027696877,
+      "constrained_route_fraction": 0.6038961038961039
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90008,
+    "map_id": "2d019be2d9e176b06652",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.15152674905497032,
+      "route_length": 12.08833884535307,
+      "tortuosity": 1.0773503542777898,
+      "turn_count": 4,
+      "turn_radians": 3.1748517645563075,
+      "min_route_clearance": 0.13888048838605277,
+      "constrained_route_fraction": 0.613747954173486
+    }
+  },
+  {
+    "kind": "warehouse_aisles",
+    "seed": 90009,
+    "map_id": "902d89351bb935e47590",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.14770072724692943,
+      "route_length": 12.227939583151926,
+      "tortuosity": 1.0623950411309224,
+      "turn_count": 3,
+      "turn_radians": 2.4865227128726772,
+      "min_route_clearance": 0.15353440482122177,
+      "constrained_route_fraction": 0.42718446601941745
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91000,
+    "map_id": "646019e902fc2037c9d0",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.12912249234261403,
+      "route_length": 18.715486477034133,
+      "tortuosity": 1.675405228392416,
+      "turn_count": 9,
+      "turn_radians": 10.810167671906427,
+      "min_route_clearance": 0.1444499912323211,
+      "constrained_route_fraction": 0.6578947368421053
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91001,
+    "map_id": "063a3e3059d47259f9c3",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.13059946048816376,
+      "route_length": 18.190960945341953,
+      "tortuosity": 1.6354209973066103,
+      "turn_count": 9,
+      "turn_radians": 11.228839927368798,
+      "min_route_clearance": 0.13308715581972713,
+      "constrained_route_fraction": 0.7170626349892009
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91002,
+    "map_id": "ad65cb5e2c68ab3b00b0",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.13184215991796835,
+      "route_length": 16.43316992823125,
+      "tortuosity": 1.5497006449059434,
+      "turn_count": 9,
+      "turn_radians": 10.238793499485453,
+      "min_route_clearance": 0.13210986447003742,
+      "constrained_route_fraction": 0.7050359712230215
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91003,
+    "map_id": "604c7a6ee714cb6dffa6",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.13920937091130248,
+      "route_length": 16.971084129102024,
+      "tortuosity": 1.568870140737958,
+      "turn_count": 9,
+      "turn_radians": 10.539548785308057,
+      "min_route_clearance": 0.13126692431667492,
+      "constrained_route_fraction": 0.6995359628770301
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91004,
+    "map_id": "b592b709f7b867711efd",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.14309529779928817,
+      "route_length": 19.935836813744015,
+      "tortuosity": 1.8040360120446453,
+      "turn_count": 9,
+      "turn_radians": 11.228279091596235,
+      "min_route_clearance": 0.13015986874822316,
+      "constrained_route_fraction": 0.6946640316205533
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91005,
+    "map_id": "dd9bb46e697723f7676f",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.1499476225422556,
+      "route_length": 17.72870002529877,
+      "tortuosity": 1.594991942452749,
+      "turn_count": 9,
+      "turn_radians": 11.051204612221742,
+      "min_route_clearance": 0.13093864388595433,
+      "constrained_route_fraction": 0.7388888888888889
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91006,
+    "map_id": "0868cee43507bdd8425f",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.13454359944930738,
+      "route_length": 16.60208800997261,
+      "tortuosity": 1.4875407883736418,
+      "turn_count": 8,
+      "turn_radians": 9.792846631582064,
+      "min_route_clearance": 0.13044574457567454,
+      "constrained_route_fraction": 0.6714116251482799
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91007,
+    "map_id": "458976331c4e98327696",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.1316093429082358,
+      "route_length": 16.88239470848504,
+      "tortuosity": 1.5353661981594176,
+      "turn_count": 8,
+      "turn_radians": 10.145136951671478,
+      "min_route_clearance": 0.13210255749629657,
+      "constrained_route_fraction": 0.655011655011655
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91008,
+    "map_id": "232fb4d78b0ea0184375",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.1378153375219853,
+      "route_length": 18.048149674193724,
+      "tortuosity": 1.6941630187185905,
+      "turn_count": 9,
+      "turn_radians": 11.094914302850059,
+      "min_route_clearance": 0.13854713351301035,
+      "constrained_route_fraction": 0.7265795206971678
+    }
+  },
+  {
+    "kind": "slalom_course",
+    "seed": 91009,
+    "map_id": "7b865b3e5db48813c1b4",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.14274645675760414,
+      "route_length": 17.33564574401216,
+      "tortuosity": 1.5719735539335342,
+      "turn_count": 9,
+      "turn_radians": 11.008774723352595,
+      "min_route_clearance": 0.1308174808302099,
+      "constrained_route_fraction": 0.7352941176470589
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92000,
+    "map_id": "1bf43b3c040915621bca",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06558533167050452,
+      "route_length": 13.082287941535998,
+      "tortuosity": 1.091197407928237,
+      "turn_count": 3,
+      "turn_radians": 2.0271281648149646,
+      "min_route_clearance": 0.13403604967191046,
+      "constrained_route_fraction": 0.24279210925644917
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92001,
+    "map_id": "3bfcc8ec9b0ac53d25aa",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06605183477566844,
+      "route_length": 12.41776282276913,
+      "tortuosity": 1.0710916296305089,
+      "turn_count": 1,
+      "turn_radians": 0.8903105420049071,
+      "min_route_clearance": 0.16218847773265738,
+      "constrained_route_fraction": 0.2416
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92002,
+    "map_id": "6c08d32a8222845c86ba",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06512075270252589,
+      "route_length": 12.288321378743113,
+      "tortuosity": 1.0814080393765202,
+      "turn_count": 1,
+      "turn_radians": 0.9542277988740322,
+      "min_route_clearance": 0.15146975107843824,
+      "constrained_route_fraction": 0.23263327948303716
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92003,
+    "map_id": "9017cba018612125a6f9",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06548325204482276,
+      "route_length": 12.719543144987558,
+      "tortuosity": 1.0902041102062694,
+      "turn_count": 1,
+      "turn_radians": 0.9909076994103541,
+      "min_route_clearance": 0.12975638513092347,
+      "constrained_route_fraction": 0.2125
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92004,
+    "map_id": "b7953eb7918561dab620",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06579972975818198,
+      "route_length": 12.442175482238255,
+      "tortuosity": 1.066847944878336,
+      "turn_count": 1,
+      "turn_radians": 0.8650732388447588,
+      "min_route_clearance": 0.16823696396963744,
+      "constrained_route_fraction": 0.23482428115015974
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92005,
+    "map_id": "7068b5e6372cb06f28ea",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06618939459993742,
+      "route_length": 12.643733472268245,
+      "tortuosity": 1.0600923282104078,
+      "turn_count": 1,
+      "turn_radians": 0.800981482055243,
+      "min_route_clearance": 0.13617916589480344,
+      "constrained_route_fraction": 0.25157232704402516
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92006,
+    "map_id": "2b9b1c86b2bb7c633496",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06539083880079624,
+      "route_length": 13.048265777841111,
+      "tortuosity": 1.0791677762311227,
+      "turn_count": 1,
+      "turn_radians": 0.8833035051054403,
+      "min_route_clearance": 0.12992987865223082,
+      "constrained_route_fraction": 0.23252279635258358
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92007,
+    "map_id": "2ee7771c0cd9219424ea",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06617132144547166,
+      "route_length": 12.438207993541681,
+      "tortuosity": 1.0740819029624167,
+      "turn_count": 1,
+      "turn_radians": 0.8553383383428517,
+      "min_route_clearance": 0.14376896196794992,
+      "constrained_route_fraction": 0.24242424242424243
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92008,
+    "map_id": "47ee0c71c415abaf1c96",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06606750251428482,
+      "route_length": 12.438075216785954,
+      "tortuosity": 1.0617018915171215,
+      "turn_count": 1,
+      "turn_radians": 0.8231572649658458,
+      "min_route_clearance": 0.13026226854556372,
+      "constrained_route_fraction": 0.24600638977635783
+    }
+  },
+  {
+    "kind": "four_rooms",
+    "seed": 92009,
+    "map_id": "5745f734f611a981f6b8",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 7,
+      "obstacle_density": 0.06492250363201552,
+      "route_length": 12.82323506960921,
+      "tortuosity": 1.0957131939614233,
+      "turn_count": 1,
+      "turn_radians": 1.0417049999022585,
+      "min_route_clearance": 0.13171932564934935,
+      "constrained_route_fraction": 0.1875968992248062
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93000,
+    "map_id": "273e24e3b7174de503dc",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.17469472169364628,
+      "route_length": 23.79634939769113,
+      "tortuosity": 2.163764985032022,
+      "turn_count": 9,
+      "turn_radians": 11.574657958376623,
+      "min_route_clearance": 0.13397189262771186,
+      "constrained_route_fraction": 0.5822259136212624
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93001,
+    "map_id": "0f4dbbdbe8d3f29bf38d",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.15907387692260144,
+      "route_length": 22.740902798454382,
+      "tortuosity": 2.067584347684598,
+      "turn_count": 9,
+      "turn_radians": 11.626981728835759,
+      "min_route_clearance": 0.13195822545359898,
+      "constrained_route_fraction": 0.6046915725456126
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93002,
+    "map_id": "f590efa7624a5724a4e8",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.15924472249755076,
+      "route_length": 24.99488739977187,
+      "tortuosity": 2.2728600809516415,
+      "turn_count": 10,
+      "turn_radians": 12.724326076511383,
+      "min_route_clearance": 0.1316393899296755,
+      "constrained_route_fraction": 0.5675889328063242
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93003,
+    "map_id": "2b1dc58c03a3a439d47a",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.1787186925638149,
+      "route_length": 25.008003177030073,
+      "tortuosity": 2.2384411424134916,
+      "turn_count": 9,
+      "turn_radians": 11.828122627489046,
+      "min_route_clearance": 0.13138453674462724,
+      "constrained_route_fraction": 0.6047430830039525
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93004,
+    "map_id": "41283d69c3d5efc75047",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.1560630380972253,
+      "route_length": 23.33358587572456,
+      "tortuosity": 2.1190379708359997,
+      "turn_count": 9,
+      "turn_radians": 11.358012538094254,
+      "min_route_clearance": 0.13314512966643116,
+      "constrained_route_fraction": 0.5908706677937448
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93005,
+    "map_id": "728d0eaf14cd0065eeb7",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.17307171792959897,
+      "route_length": 24.195475514808834,
+      "tortuosity": 2.226554891659321,
+      "turn_count": 12,
+      "turn_radians": 13.14179397724093,
+      "min_route_clearance": 0.13076407274160556,
+      "constrained_route_fraction": 0.6628664495114006
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93006,
+    "map_id": "0c5362b25b4c0a4cdb62",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.16916782747206618,
+      "route_length": 24.514262894694156,
+      "tortuosity": 2.172269019442102,
+      "turn_count": 9,
+      "turn_radians": 11.554474481354077,
+      "min_route_clearance": 0.14062781450574247,
+      "constrained_route_fraction": 0.5737308622078968
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93007,
+    "map_id": "99daa9dbdecfa33ff7a7",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.18028997376645614,
+      "route_length": 25.59221174958575,
+      "tortuosity": 2.3800056472455147,
+      "turn_count": 10,
+      "turn_radians": 13.31212222270703,
+      "min_route_clearance": 0.130758753635958,
+      "constrained_route_fraction": 0.6044718581341557
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93008,
+    "map_id": "db61fa6411f16e3728e0",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.1688168788380616,
+      "route_length": 24.102932452605906,
+      "tortuosity": 2.2627076479107413,
+      "turn_count": 10,
+      "turn_radians": 12.627070318924329,
+      "min_route_clearance": 0.13990006617081796,
+      "constrained_route_fraction": 0.5919869174161897
+    }
+  },
+  {
+    "kind": "precision_gates",
+    "seed": 93009,
+    "map_id": "fba335d66a93d9f2b20f",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 10,
+      "obstacle_density": 0.1863020864145246,
+      "route_length": 25.093358902919242,
+      "tortuosity": 2.281847455782495,
+      "turn_count": 10,
+      "turn_radians": 12.487573495576953,
+      "min_route_clearance": 0.12988604773665458,
+      "constrained_route_fraction": 0.6149606299212599
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94000,
+    "map_id": "adb14224c0e64a3897d0",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10840000000000007,
+      "route_length": 16.037850854312865,
+      "tortuosity": 3.486012037124889,
+      "turn_count": 4,
+      "turn_radians": 4.722689441925496,
+      "min_route_clearance": 0.130177287511703,
+      "constrained_route_fraction": 0.6428571428571429
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94001,
+    "map_id": "ed8de2af94053ab4c5db",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10840000000000007,
+      "route_length": 16.445554554557354,
+      "tortuosity": 3.572095296084247,
+      "turn_count": 5,
+      "turn_radians": 4.689230935422437,
+      "min_route_clearance": 0.13789723537573267,
+      "constrained_route_fraction": 0.6209386281588448
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94002,
+    "map_id": "3ebdebbdb77f05216b0a",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10840000000000007,
+      "route_length": 16.64265666314291,
+      "tortuosity": 3.6114634614972334,
+      "turn_count": 4,
+      "turn_radians": 4.747874668372985,
+      "min_route_clearance": 0.13103425590912304,
+      "constrained_route_fraction": 0.6218787158145065
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94003,
+    "map_id": "433858e3f2c3cf2e1434",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10840000000000004,
+      "route_length": 16.49880355569698,
+      "tortuosity": 3.581627355598163,
+      "turn_count": 4,
+      "turn_radians": 4.649924617562524,
+      "min_route_clearance": 0.134045790195836,
+      "constrained_route_fraction": 0.6194477791116446
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94004,
+    "map_id": "564b8437830b1e012615",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10839999999999995,
+      "route_length": 16.93738857589054,
+      "tortuosity": 3.681586243567192,
+      "turn_count": 5,
+      "turn_radians": 4.63581397576168,
+      "min_route_clearance": 0.131529509141197,
+      "constrained_route_fraction": 0.6074766355140186
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94005,
+    "map_id": "956dbef7a091fc073b55",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.1084,
+      "route_length": 16.39877886693988,
+      "tortuosity": 3.5506433362129273,
+      "turn_count": 4,
+      "turn_radians": 4.64235223051006,
+      "min_route_clearance": 0.13404258037578848,
+      "constrained_route_fraction": 0.6292270531400966
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94006,
+    "map_id": "5e7015988268d5f56311",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10840000000000004,
+      "route_length": 16.638495056648868,
+      "tortuosity": 3.6109789882766505,
+      "turn_count": 4,
+      "turn_radians": 4.641009650851851,
+      "min_route_clearance": 0.13075489488610015,
+      "constrained_route_fraction": 0.6235154394299287
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94007,
+    "map_id": "85bbab3a441a61031739",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10840000000000007,
+      "route_length": 16.41148180372379,
+      "tortuosity": 3.5524576162225268,
+      "turn_count": 4,
+      "turn_radians": 4.698486178976127,
+      "min_route_clearance": 0.13001311018168354,
+      "constrained_route_fraction": 0.6277108433734939
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94008,
+    "map_id": "a95cb8e121b622f4b995",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10840000000000001,
+      "route_length": 16.539090211687203,
+      "tortuosity": 3.595365030487391,
+      "turn_count": 4,
+      "turn_radians": 4.679091660533819,
+      "min_route_clearance": 0.13027476314890435,
+      "constrained_route_fraction": 0.6140979689366786
+    }
+  },
+  {
+    "kind": "double_switchback",
+    "seed": 94009,
+    "map_id": "bdd4c1009681603ea751",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 6,
+      "obstacle_density": 0.10840000000000005,
+      "route_length": 16.184879873970385,
+      "tortuosity": 3.5184271113135392,
+      "turn_count": 4,
+      "turn_radians": 4.590060076546437,
+      "min_route_clearance": 0.13287486124283182,
+      "constrained_route_fraction": 0.6304878048780488
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95000,
+    "map_id": "e421e3acfd28cb88d66e",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.1939132328040989,
+      "route_length": 11.320785339586303,
+      "tortuosity": 1.098606974957118,
+      "turn_count": 1,
+      "turn_radians": 1.0709563683460255,
+      "min_route_clearance": 0.13048535886019702,
+      "constrained_route_fraction": 0.42105263157894735
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95001,
+    "map_id": "b476f4621940821c0b56",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.19252825639558394,
+      "route_length": 11.878551126625599,
+      "tortuosity": 1.150961566784098,
+      "turn_count": 2,
+      "turn_radians": 1.263757406493001,
+      "min_route_clearance": 0.1694089583174913,
+      "constrained_route_fraction": 0.4080267558528428
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95002,
+    "map_id": "c17b87cf094a561dffbf",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.19496259691133713,
+      "route_length": 10.81922921382126,
+      "tortuosity": 1.0498164380031394,
+      "turn_count": 1,
+      "turn_radians": 1.1575084366798327,
+      "min_route_clearance": 0.14559053064651406,
+      "constrained_route_fraction": 0.5860805860805861
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95003,
+    "map_id": "daaf9a794d8af858864f",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.19561059079794244,
+      "route_length": 11.18518938915046,
+      "tortuosity": 1.0836814635497742,
+      "turn_count": 1,
+      "turn_radians": 0.9964752392595839,
+      "min_route_clearance": 0.1370999780291277,
+      "constrained_route_fraction": 0.5275310834813499
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95004,
+    "map_id": "82813c19240c82c37846",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.1980330653047148,
+      "route_length": 11.117214139739074,
+      "tortuosity": 1.0793409249363968,
+      "turn_count": 1,
+      "turn_radians": 1.2731141076971717,
+      "min_route_clearance": 0.13648760367192891,
+      "constrained_route_fraction": 0.5960854092526691
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95005,
+    "map_id": "1a01f1c278449f85eb12",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.19478582813063172,
+      "route_length": 11.289739243212667,
+      "tortuosity": 1.0945196876740144,
+      "turn_count": 1,
+      "turn_radians": 1.0507131284660436,
+      "min_route_clearance": 0.1328670198508936,
+      "constrained_route_fraction": 0.4084507042253521
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95006,
+    "map_id": "e4cd1c4a4bb934cbc3a1",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.19613446323974046,
+      "route_length": 11.682107515236996,
+      "tortuosity": 1.1274808386891313,
+      "turn_count": 1,
+      "turn_radians": 1.1640470473399667,
+      "min_route_clearance": 0.15662441221998463,
+      "constrained_route_fraction": 0.41496598639455784
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95007,
+    "map_id": "85d7155b740775f1c7b4",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.2035157224295663,
+      "route_length": 11.22657387726413,
+      "tortuosity": 1.0895145762373213,
+      "turn_count": 1,
+      "turn_radians": 1.01067406213823,
+      "min_route_clearance": 0.13377646942598853,
+      "constrained_route_fraction": 0.42226148409893993
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95008,
+    "map_id": "6824e64644340022469e",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.193830802850216,
+      "route_length": 12.32164308196633,
+      "tortuosity": 1.1962733978421403,
+      "turn_count": 2,
+      "turn_radians": 1.4028823568269027,
+      "min_route_clearance": 0.15918531877255598,
+      "constrained_route_fraction": 0.3919354838709677
+    }
+  },
+  {
+    "kind": "central_island",
+    "seed": 95009,
+    "map_id": "58a9cc3ed9ba95b157d7",
+    "suite": "exploratory",
+    "complexity": {
+      "obstacle_count": 5,
+      "obstacle_density": 0.19354393766164538,
+      "route_length": 12.01864405255822,
+      "tortuosity": 1.1666396189555772,
+      "turn_count": 2,
+      "turn_radians": 1.3211174190948185,
+      "min_route_clearance": 0.1386313539641607,
+      "constrained_route_fraction": 0.39669421487603307
+    }
+  }
+]

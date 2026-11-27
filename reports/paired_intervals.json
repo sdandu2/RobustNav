@@ -1,0 +1,29 @@
+[
+  {
+    "condition": "clean",
+    "difference": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "time_difference_s": -0.15444444444444466,
+    "time_ci95_low": -0.19777777777777797,
+    "time_ci95_high": -0.11444444444444468
+  },
+  {
+    "condition": "mild",
+    "difference": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "time_difference_s": -1.0199999999999998,
+    "time_ci95_low": -1.0888888888888888,
+    "time_ci95_high": -0.951111111111111
+  },
+  {
+    "condition": "strong",
+    "difference": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "time_difference_s": -2.9033333333333338,
+    "time_ci95_low": -3.0488888888888894,
+    "time_ci95_high": -2.766638888888888
+  }
+]

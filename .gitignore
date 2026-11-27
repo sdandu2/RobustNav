@@ -1,0 +1,38 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+reports/phase1/logs/*.csv
+reports/phase1/logs/*.json
+reports/phase1/screenshots/*.png
+reports/phase1/figures/*.png
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+.vite/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python-generated files
+*.pyo
+*.egg-info/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Local editor and temporary files
+.vscode/
+.idea/
+*.log
+*.tmp
+*.zip
+.DS_Store
+Thumbs.db

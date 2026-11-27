@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "mode": "Chromium offline with real FastAPI TestClient responses",
+  "checks": [
+    "four controllers",
+    "playback",
+    "spatial",
+    "inspection",
+    "overlay",
+    "custom dropout",
+    "map editor",
+    "batch",
+    "research",
+    "models",
+    "methodology",
+    "overview",
+    "mobile layout",
+    "reverse step",
+    "workspace expansion",
+    "camera rotation and reset",
+    "motion telemetry",
+    "direct controller inspection",
+    "configuration dirty state",
+    "batch limit preview",
+    "no JS errors"
+  ]
+}

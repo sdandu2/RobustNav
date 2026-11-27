@@ -1,0 +1,21 @@
+export type Controller='expert'|'reactive'|'clean_mlp'|'robust_mlp';
+export const controllers:Controller[]=['expert','reactive','clean_mlp','robust_mlp'];
+export const labels:Record<Controller,string>={expert:'A* Expert',reactive:'Reactive',clean_mlp:'Clean MLP',robust_mlp:'Robust MLP'};
+export const colors:Record<Controller,string>={expert:'#536895',reactive:'#E0FFFF',clean_mlp:'#F984EF',robust_mlp:'#48D1CC'};
+export type Point=[number,number];
+export type Rect={x:number;y:number;w:number;h:number};
+export type World={width:number;height:number;start:Point;goal:Point;obstacles:Rect[];robot_radius:number;initial_heading:number};
+export type Outcome={status:string;steps:number;elapsed_seconds:number;traveled:number;min_clearance:number;goal_distance:number;controller:Controller;condition:string};
+export type Frame=(number|null)[];
+export type Telemetry={features:number[];target:Point;hidden:number[][]|null};
+export type Run={controller:Controller;frames:Frame[];outcome:Outcome;telemetry?:(Telemetry|null)[]};
+export type Episode={world:World;path:Point[];runs:Run[];dt:number;map_seed:number;kind:string;condition:string;model_seed:number;noise_stream:number;map_id:string;exploratory?:boolean};
+export type Settings={kind:string;map_seed:number;condition:string;model_seed:number;stream:number;sigma:number;dropout:number;pattern:string;bias:number;disabled:number[];time_limit:number;controllers:Controller[];custom_map?:{start:Point;goal:Point;obstacles:Rect[];heading:number}};
+export type CatalogMap={kind:string;seed:number;suite:string;map_id?:string};
+export type Catalog={families:string[];maps:CatalogMap[];exploratory_families?:string[];exploratory_maps?:CatalogMap[];environment_descriptions?:Record<string,string>;conditions:Record<string,[number,number]>;model_seeds:number[];streams:number[]};
+export type Row={controller:Controller;condition:string;n:number;success:number;collisions:number;timeouts:number;mean_elapsed:number;mean_success_time:number|null;mean_clearance:number};
+export type Suite={maps:number;episodes:number;rows:Row[]};
+export type Research={standard:Suite;advanced:Suite;crossed:Suite;prediction:{controller:Controller;condition:string;output:string;rmse:number;mae:number;r2:number}[];figures:{group:string;name:string;url:string}[];inventory:unknown[]};
+export const title=(s:string)=>s.replace(/_/g,' ').replace(/\b\w/g,x=>x.toUpperCase());
+export const fmt=(n:number,d=1)=>n.toFixed(d);
+export async function api<T>(url:string,body?:unknown):Promise<T>{const r=await fetch(url,body===undefined?undefined:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const data=await r.json();if(!r.ok)throw new Error(typeof data.detail==='string'?data.detail:JSON.stringify(data.detail));return data as T;}

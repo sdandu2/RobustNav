@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "browser": "Chromium",
+  "mode": "offline fixture UI test (real TestClient API responses)",
+  "checks": [
+    "four controllers",
+    "step/reset/play/pause/scrub",
+    "8x playback",
+    "terminal 38.4s",
+    "research suite and figures",
+    "models",
+    "methodology",
+    "change map",
+    "mobile overflow",
+    "no JS errors"
+  ]
+}
